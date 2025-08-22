@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+    <body style="font-family: sans-serif; background-color: #f0f0f0; text-align: center;">
+        <h2 style="color: #333;">The JS string() Method</h2>
+        <p style="font-size: 16px; color: #555;">The string() method converts a number to a string.</p>
+        <p id="number_result" style="font-size: 18px; font-weight: bold; color: #007BFF;"></p>
+        <p id="string_result" style="font-size: 18px; font-weight: bold; color: #28a745;"></p>
+        <script>
+            var x = 70;
+            var y = 90;
+            document.getElementById("number_result").innerHTML = "As a number: " + (x + y);
+            document.getElementById("string_result").innerHTML = "As a string: " + String(x) + String(y);
+        </script>
+    </body>
+</html>

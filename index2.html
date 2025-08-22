@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+    <body style="font-family: sans-serif; background-color: #f0f0f0; text-align: center;">
+        <h2 style="color: #333;">JS Error handling</h2>
+        <p style="font-size: 16px; color: #555;">This example demonstrates how to use <b>catch</b> to display an error message.</p>
+        <p id="error_message" style="font-size: 18px; font-weight: bold; color: #dc3545;"></p>
+        <script>
+            try {
+                addalert("Welcome guest!");
+            }
+            catch(err) {
+                document.getElementById("error_message").innerHTML = "Error: " + err.message;
+            }
+        </script>
+    </body>
+</html>
